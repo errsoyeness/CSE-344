@@ -1,0 +1,6 @@
+1 Ali_Kaya EXPRESS 2
+2 Ayse_Yilmaz ECONOMY 1
+3 Mehmet_Demir STANDARD 3
+4 Zeynep_Ak EXPRESS 1
+5 Can_Oz STANDARD 2
+6 Elif_Sahin ECONOMY 2

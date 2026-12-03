@@ -1,0 +1,8 @@
+102 world 0
+108 delta 0
+103 hello 1
+106 crane 1
+101 apple 2
+105 block 2
+104 sort 3
+107 brave 3

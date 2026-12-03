@@ -1,0 +1,6 @@
+[2026-04-20 10:00:01] [INFO] [auth] user login ok
+[2026-04-20 10:00:02] [ERROR] [db] connection error: timeout while connecting
+[2026-04-20 10:00:03] [WARN] [cache] cache miss rate high
+[2026-04-20 10:00:04] [DEBUG] [scheduler] tick
+[2026-04-20 10:00:05] [ERROR] [payment] transaction fail, errorerror code 42
+[2026-04-20 10:00:06] [INFO] [api] request served in 12ms

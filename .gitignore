@@ -1,0 +1,21 @@
+# Object files and binaries
+*.o
+*.out
+myFind
+procSearch
+hw3
+analyzer
+cargoGTU
+
+# Run outputs and logs
+*.log
+*.bin
+stats.txt
+run.log
+
+# Archives and documents
+*.zip
+*.pdf
+*.docx
+*.pptx
+!HW04/examples/*.log

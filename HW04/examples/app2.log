@@ -1,0 +1,5 @@
+[2026-04-20 11:00:01] [WARN] [db] slow query detected, timeout risk
+[2026-04-20 11:00:02] [ERROR] [auth] token validation fail
+[2026-04-20 11:00:03] [INFO] [payment] refund processed
+[2026-04-20 11:00:04] [DEBUG] [api] headers parsed
+[2026-04-20 11:00:05] [ERROR] [db] replication error
